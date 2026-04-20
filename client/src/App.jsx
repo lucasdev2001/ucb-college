@@ -13,12 +13,15 @@ function App() {
 
   return (
     <>
-      <nav class="navbar bg-primary shadow-sm">
+      <nav class="navbar bg-primary shadow-sm" data-theme="corporate">
         <a class="link hover:link-primary text-xl text-white">
           Universidade Católica
         </a>
       </nav>
-      <main className="grid justify-center p-3 mx-auto text-center">
+      <main
+        className="grid justify-center p-3 mx-auto text-center"
+        data-theme="corporate"
+      >
         <div className="overflow-x-auto">
           <img src={logo} className="max-w-xs rounded-xl self-center" />
           <table className="table">
@@ -32,7 +35,10 @@ function App() {
               {students.map((student) => (
                 <tr>
                   <td>
-                    <button className="btn btn-circle me-3 btn-primary">
+                    <button
+                      className="btn btn-circle me-3 btn-primary"
+                      data-theme="corporate"
+                    >
                       <i class="fa-solid fa-user-graduate"></i>
                     </button>
                     {student.fullName}
