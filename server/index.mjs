@@ -17,4 +17,10 @@ app.get("/api/students", async (req, res) => {
   res.json(students);
 });
 
+app.post("/api/students", async (req, res) => {
+  const { fullName, studentId } = req.body;
+  await Student.create({ fullName, studentId });
+  res.status(201).end();
+});
+
 app.listen(process.env.PORT);
