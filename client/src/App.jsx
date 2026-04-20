@@ -30,7 +30,7 @@ function App() {
             </thead>
             <tbody>
               {students.map((student) => (
-                <tr>
+                <tr key={student._id}>
                   <td>
                     <button className="btn btn-circle me-3 btn-primary">
                       <i class="fa-solid fa-user-graduate"></i>
